@@ -1,0 +1,22 @@
+{
+  "name": "beautiful-mermaid-cli",
+  "version": "1.0.0",
+  "description": "CLI and playground for rendering Mermaid diagrams as beautiful SVG/PNG images with embedded metadata",
+  "type": "module",
+  "bin": {
+    "beautiful-mermaid-cli": "./bin/cli.mjs"
+  },
+  "files": ["bin", "src", "README.md"],
+  "scripts": {
+    "dev": "cd playground && npm run dev",
+    "build": "cd playground && npm run build",
+    "start": "node bin/cli.mjs"
+  },
+  "dependencies": {
+    "beautiful-mermaid": "^1.1.3",
+    "commander": "^12.1.0",
+    "sharp": "^0.33.0"
+  },
+  "engines": { "node": ">=18.0.0" },
+  "license": "MIT"
+}
